@@ -1,0 +1,22 @@
+Demo uzorci (mono, 44.1 kHz, ~10 s) — očekivane komponente u spektru.
+Bez fade-in/out na granicama fajla (amplituda skokovito ide 0↔signal na početku/kraju).
+
+01-sine-440hz.wav
+  ~440 Hz sinus (A4). Na spektru: jedan jak vrh oko 440 Hz.
+
+02-chord-a-major.wav
+  Tri tona istovremeno: ~440 Hz, ~550 Hz, ~660 Hz (približno čisti tonovi u dur akordu).
+
+03-white-noise.wav
+  Ravnomerno po frekvencijama (beli šum). Spektar: široka „ploča“, bez jednog vrha.
+
+04-sweep-100-8000hz.wav
+  Kontinuirani eksponencijalni sweep od ~100 Hz do ~8000 Hz tokom celog fajla (vreme → frekvencija).
+
+05-click-train-120bpm.wav
+  Kratki širokopojasni impulsi (~120 udaraca u minuti), nije jedna sinusoida.
+
+06-mixed-bass-mid-noise.wav
+  ~82 Hz bas + ~330 Hz srednji ton + šum (širok spektar).
+
+Nyquist pri 44.1 kHz: ~22050 Hz (iznad toga nema smisla u diskretnom zapisu).
